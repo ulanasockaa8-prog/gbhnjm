@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "casino",
+	"version": "${version}",
+	"name": "Казино",
+	"description": "Предмет-казино: ставь вещи из инвентаря и выбивай любые предметы игры. Бегунок, фейерверки, серия побед и «удвоить или ничего».",
+	"authors": ["Casino"],
+	"license": "CC0-1.0",
+	"icon": "assets/casino/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.casino.CasinoMod"],
+		"client": ["dev.casino.client.CasinoClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
